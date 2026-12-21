@@ -4,8 +4,9 @@ interface PropTypes {
   title?: string;
 }
 
+// Buat title browser, default "Jumpa"
 const PageHead = (props: PropTypes) => {
-  const { title = "Temu" } = props;
+  const { title = "Jumpa" } = props;
   return (
     <Head>
       <title>{title}</title>

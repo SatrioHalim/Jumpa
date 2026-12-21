@@ -2,92 +2,178 @@
 @import "@heroui/styles";
 
 /*
- * HeroUI Theme Customization
- * Add this to your global.css after importing @heroui/styles
- * Only includes variables users need to customize
- * @see https://heroui.com/docs/react/getting-started/theming
+ * Jumpa Brand & Design Guideline v1.0
+ * Token brand diterjemahkan ke Tailwind v4 (@theme) + variabel theme HeroUI v3.
+ * 
  */
 
+@theme {
+  --breakpoint-3xl: 120rem; /* 1920px */
+
+  /* ---------- Palet brand → bg-navy, text-mint-deep, border-mist, dst. ---------- */
+  --color-navy: #172b3a; /* teks utama, navbar, footer, logo */
+  --color-mint: #63ddb5; /* tombol primary, date badge, highlight (BUKAN untuk teks di latar terang) */
+  --color-mint-deep: #147a5c; /* link & teks hijau, focus ring, sukses */
+  --color-mint-soft: #ddf6ee; /* chip kategori, section highlight */
+  --color-coral: #ff8066; /* badge "Hampir habis", ilustrasi */
+  --color-coral-deep: #c2452d; /* teks coral, sisa kuota, error */
+  --color-mist: #e3e7e4; /* border, divider */
+  --color-ink-muted: #5b6b76; /* teks sekunder, caption (Slate) */
+
+  /* ---------- Skala teks → text-display, text-heading-1, ... ---------- */
+  --text-display: 3rem; /* 48 */
+  --text-display--line-height: 3.5rem; /* 56 */
+  --text-display--font-weight: 800;
+  --text-display--letter-spacing: -0.03em;
+
+  --text-heading-1: 2rem; /* 32 */
+  --text-heading-1--line-height: 2.5rem; /* 40 */
+  --text-heading-1--font-weight: 700;
+  --text-heading-1--letter-spacing: -0.02em;
+
+  --text-heading-2: 1.5rem; /* 24 */
+  --text-heading-2--line-height: 2rem; /* 32 */
+  --text-heading-2--font-weight: 700;
+  --text-heading-2--letter-spacing: -0.02em;
+
+  --text-heading-3: 1.125rem; /* 18 */
+  --text-heading-3--line-height: 1.625rem; /* 26 */
+  --text-heading-3--font-weight: 700;
+  --text-heading-3--letter-spacing: -0.01em;
+
+  --text-body: 1rem; /* 16 */
+  --text-body--line-height: 1.5rem; /* 24 */
+  --text-body--font-weight: 400;
+
+  --text-small: 0.875rem; /* 14 */
+  --text-small--line-height: 1.25rem; /* 20 */
+  --text-small--font-weight: 500;
+
+  --text-price: 1.25rem; /* 20 */
+  --text-price--line-height: 1.75rem; /* 28 */
+  --text-price--font-weight: 700;
+
+  /* ---------- Shadow → shadow-card, shadow-raised ---------- */
+  --shadow-card: 0 1px 2px 0 rgb(23 43 58 / 0.04), 0 2px 8px 0 rgb(23 43 58 / 0.06);
+  --shadow-raised: 0 4px 12px 0 rgb(23 43 58 / 0.08), 0 12px 32px 0 rgb(23 43 58 / 0.12);
+}
+
+/*
+ * Theme HeroUI (light / default)
+ * primary(accent) = mint + teks navy, success = mint-deep, warning = coral,
+ * danger = coral-deep, background = surface, kartu = putih, border = mist, focus = mint-deep.
+ */
 :root,
 .light,
 .default,
 [data-theme="light"],
 [data-theme="default"] {
-  /* Theme Colors (Light Mode) */
-  --accent: oklch(62.04% 0.1950 253.83);
-  --accent-foreground: oklch(99.11% 0 0);
-  --background: oklch(97.02% 0.0015 253.83);
-  --border: oklch(90.00% 0.0015 253.83);
-  --danger: oklch(65.32% 0.2335 25.74);
-  --danger-foreground: oklch(99.11% 0 0);
-  --default: oklch(94.00% 0.0015 253.83);
-  --default-foreground: oklch(21.03% 0.0059 253.83);
-  --field-background: oklch(100.00% 0.0008 253.83);
-  --field-border: transparent;
-  --field-foreground: oklch(21.03% 0.0015 253.83);
-  --field-placeholder: oklch(55.17% 0.0030 253.83);
-  --focus: oklch(62.04% 0.1950 253.83);
-  --foreground: oklch(21.03% 0.0015 253.83);
-  --muted: oklch(55.17% 0.0030 253.83);
-  --overlay: oklch(100.00% 0.0004 253.83);
-  --overlay-foreground: oklch(21.03% 0.0015 253.83);
-  --scrollbar: oklch(87.10% 0.0015 253.83);
-  --segment: oklch(100.00% 0.0015 253.83);
-  --segment-foreground: oklch(21.03% 0.0015 253.83);
-  --separator: oklch(92.00% 0.0015 253.83);
-  --success: oklch(73.29% 0.1941 150.81);
-  --success-foreground: oklch(21.03% 0.0059 150.81);
-  --surface: oklch(100.00% 0.0008 253.83);
-  --surface-foreground: oklch(21.03% 0.0015 253.83);
-  --surface-secondary: oklch(95.24% 0.0012 253.83);
-  --surface-secondary-foreground: oklch(21.03% 0.0015 253.83);
-  --surface-tertiary: oklch(93.73% 0.0012 253.83);
-  --surface-tertiary-foreground: oklch(21.03% 0.0015 253.83);
-  --warning: oklch(78.19% 0.1590 72.33);
-  --warning-foreground: oklch(21.03% 0.0059 72.33);
+  --accent: #63ddb5;
+  --accent-foreground: #172b3a; /* teks navy di atas mint (8.7:1), jangan putih */
+  --background: #f7f8f6;
+  --foreground: #172b3a;
+  --border: #e3e7e4;
+  --separator: #e3e7e4;
+  --danger: #c2452d;
+  --danger-foreground: #ffffff;
+  --default: #eef1ef;
+  --default-foreground: #172b3a;
+  --field-background: #ffffff;
+  --field-border: #e3e7e4;
+  --field-foreground: #172b3a;
+  --field-placeholder: #5b6b76;
+  --focus: #147a5c;
+  --muted: #5b6b76;
+  --overlay: #ffffff;
+  --overlay-foreground: #172b3a;
+  --scrollbar: #e3e7e4;
+  --segment: #ffffff;
+  --segment-foreground: #172b3a;
+  --success: #147a5c;
+  --success-foreground: #ffffff;
+  --surface: #ffffff;
+  --surface-foreground: #172b3a;
+  --surface-secondary: #f7f8f6;
+  --surface-secondary-foreground: #172b3a;
+  --surface-tertiary: #eef1ef;
+  --surface-tertiary-foreground: #172b3a;
+  --warning: #ff8066;
+  --warning-foreground: #172b3a;
 
-  /* Border Radius */
-  --radius: 0.5rem;
-  --field-radius: 0.75rem;
+  /* Shadow: kartu = shadow-card, modal/dropdown = shadow-raised */
+  --surface-shadow: 0 1px 2px 0 rgb(23 43 58 / 0.04), 0 2px 8px 0 rgb(23 43 58 / 0.06);
+  --overlay-shadow: 0 4px 12px 0 rgb(23 43 58 / 0.08), 0 12px 32px 0 rgb(23 43 58 / 0.12);
 
-  /* Font Family */
-  /* Make sure to load Inter font in your app */
-  --font-sans: var(--font-inter);
+  /*
+   * Radius. HeroUI menurunkan skala dari --radius:
+   * rounded-sm = 0.5x (8px), rounded-md = 0.75x (12px), rounded-lg = 1x (16px)
+   * → pas dengan radius-sm / radius-md / radius-lg di guideline.
+   */
+  --radius: 1rem;
+  --field-radius: 0.75rem; /* input 12px */
+
+  /* Plus Jakarta Sans, didaftarkan di src/pages/_app.tsx */
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
+/*
+ * Dark mode belum didefinisikan di guideline. Ini turunan sementara berbasis navy
+ * (mint & coral aman sebagai aksen di atas navy). Aktif kalau <html class="dark">.
+ */
 .dark,
 [data-theme="dark"] {
   color-scheme: dark;
-  /* Theme Colors (Dark Mode) */
-  --accent: oklch(62.04% 0.1950 253.83);
-  --accent-foreground: oklch(99.11% 0 0);
-  --background: oklch(12.00% 0.0015 253.83);
-  --border: oklch(28.00% 0.0015 253.83);
-  --danger: oklch(59.40% 0.1973 24.63);
-  --danger-foreground: oklch(99.11% 0 0);
-  --default: oklch(27.40% 0.0015 253.83);
-  --default-foreground: oklch(99.11% 0 0);
-  --field-background: oklch(21.03% 0.0030 253.83);
-  --field-border: transparent;
-  --field-foreground: oklch(99.11% 0.0015 253.83);
-  --field-placeholder: oklch(70.50% 0.0030 253.83);
-  --focus: oklch(62.04% 0.1950 253.83);
-  --foreground: oklch(99.11% 0.0015 253.83);
-  --muted: oklch(70.50% 0.0030 253.83);
-  --overlay: oklch(21.03% 0.0030 253.83);
-  --overlay-foreground: oklch(99.11% 0.0015 253.83);
-  --scrollbar: oklch(70.50% 0.0015 253.83);
-  --segment: oklch(39.64% 0.0015 253.83);
-  --segment-foreground: oklch(99.11% 0.0015 253.83);
-  --separator: oklch(25.00% 0.0015 253.83);
-  --success: oklch(73.29% 0.1941 150.81);
-  --success-foreground: oklch(21.03% 0.0059 150.81);
-  --surface: oklch(21.03% 0.0030 253.83);
-  --surface-foreground: oklch(99.11% 0.0015 253.83);
-  --surface-secondary: oklch(25.70% 0.0023 253.83);
-  --surface-secondary-foreground: oklch(99.11% 0.0015 253.83);
-  --surface-tertiary: oklch(27.21% 0.0023 253.83);
-  --surface-tertiary-foreground: oklch(99.11% 0.0015 253.83);
-  --warning: oklch(82.03% 0.1392 76.34);
-  --warning-foreground: oklch(21.03% 0.0059 76.34);
+  --accent: #63ddb5;
+  --accent-foreground: #172b3a;
+  --background: #10202c;
+  --foreground: #f7f8f6;
+  --border: #2a4152;
+  --separator: #2a4152;
+  --danger: #ff8066;
+  --danger-foreground: #172b3a;
+  --default: #233849;
+  --default-foreground: #f7f8f6;
+  --field-background: #1d3243;
+  --field-border: #2a4152;
+  --field-foreground: #f7f8f6;
+  --field-placeholder: #a3b1ba;
+  --focus: #63ddb5;
+  --muted: #a3b1ba;
+  --overlay: #1d3243;
+  --overlay-foreground: #f7f8f6;
+  --scrollbar: #3a5263;
+  --segment: #2a4152;
+  --segment-foreground: #f7f8f6;
+  --success: #63ddb5;
+  --success-foreground: #172b3a;
+  --surface: #172b3a;
+  --surface-foreground: #f7f8f6;
+  --surface-secondary: #1d3243;
+  --surface-secondary-foreground: #f7f8f6;
+  --surface-tertiary: #233849;
+  --surface-tertiary-foreground: #f7f8f6;
+  --warning: #ff8066;
+  --warning-foreground: #172b3a;
+}
+
+/* Latar halaman dipasang di body supaya selalu menutup seluruh layar,
+   termasuk area yang di-scroll dan portal (modal/popover). */
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
+
+/* Penyesuaian komponen HeroUI ke guideline */
+@layer components {
+  /* Tombol radius-md (12px) — bawaan HeroUI 3x --radius (terlalu bulat). */
+  .button {
+    border-radius: var(--radius-md);
+    font-weight: 600;
+  }
+  /* Kartu & modal radius-lg (16px). */
+  .card {
+    border-radius: var(--radius-lg);
+  }
 }

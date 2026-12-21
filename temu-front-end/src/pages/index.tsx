@@ -9,7 +9,10 @@ export default function Home() {
     <main
       className={`flex min-h-screen flex-col items-center justify-center gap-4 p-24 ${inter.className}`}
     >
+      {/* Title browser */}
       <PageHead title="Home"></PageHead>
+
+      {/* Konten */}
       <h1 className="text-2xl font-bold">Hello World</h1>
       <Button onPress={() => alert("HeroUI jalan!")} variant="primary">Test HeroUI</Button>
     </main>
