@@ -16,7 +16,7 @@ export const sendMail = async ({ from, to, subject, html }: ISendMail) => {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      sender: { email: from, name: "Temu" },
+      sender: { email: from, name: "Jumpa" },
       to: [{ email: to }],
       subject,
       htmlContent: html,

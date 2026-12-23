@@ -19,8 +19,8 @@ async function init() {
 
     app.get("/", (req, res) => {
       res.status(200).json({
-        message: "Temu API service is running",
-        app_name: process.env.APP_NAME || "Temu API",
+        message: "Jumpa API service is running",
+        app_name: process.env.APP_NAME || "Jumpa API",
         app_version: process.env.APP_VERSION || "1.0.0",
         data: null,
       });
