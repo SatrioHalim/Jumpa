@@ -3,8 +3,8 @@ import swaggerAutogen from "swagger-autogen";
 const doc = {
   info: {
     version: "v1.0.0",
-    title: "Temu API Documentation",
-    description: "Temu API Documentation",
+    title: "Jumpa API Documentation",
+    description: "Jumpa API Documentation",
   },
   servers: [
     {

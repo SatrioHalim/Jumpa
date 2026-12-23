@@ -93,7 +93,7 @@ export const sendActivationEmail = async (user: User) => {
   await sendMail({
     from: process.env.EMAIL_SENDER_BREVO || "",
     to: user.email,
-    subject: "Aktivasi Akun Anda di Temu",
+    subject: "Aktivasi Akun Anda di Jumpa",
     html: contentMail,
   });
 };
