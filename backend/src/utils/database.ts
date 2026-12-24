@@ -13,7 +13,7 @@ if (process.env.DNS_SERVERS) {
 const connectDB = async () => {
   try {
     await mongoose.connect(DATABASE_URL, {
-      dbName: "db-temu",
+      dbName: "db-jumpa",
     });
 
     return Promise.resolve("Database connected successfully");
