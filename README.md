@@ -1,10 +1,10 @@
-# TEMU — Event Discovery & Ticketing Platform
+# JUMPA — Event Discovery & Ticketing Platform
 
 **Ada event, ada cerita.**
 
-TEMU is a web-based event discovery and ticketing platform that helps users explore events, book tickets, and create memorable experiences.
+JUMPA is a web-based event discovery and ticketing platform that helps users explore events, book tickets, and create memorable experiences.
 
-From concerts and festivals to workshops, seminars, and community gatherings, TEMU brings different events together in one platform.
+From concerts and festivals to workshops, seminars, and community gatherings, JUMPA brings different events together in one platform.
 
 ## Features
 
@@ -30,4 +30,4 @@ From concerts and festivals to workshops, seminars, and community gatherings, TE
 
 ---
 
-**TEMU — Discover More. Experience More.**
+**JUMPA — Discover More. Experience More.**
