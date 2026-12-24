@@ -12,7 +12,7 @@ const doc = {
       description: "Local server",
     },
     {
-      url: "https://temu-up62.onrender.com/api",
+      url: "https://jumpa-w2tz.onrender.com/api",
       description: "Production server",
     },
   ],
