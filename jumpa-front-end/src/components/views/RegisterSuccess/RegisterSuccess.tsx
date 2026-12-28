@@ -29,7 +29,7 @@ const RegisterSuccess = () => {
           Check your email for account activation.
         </p>
         <Button
-          className={"mt-4 w-fit border-mint-deep hover:bg-mint-deep text hover:text-white border-2"}
+          className={"mt-4 w-fit border-mint-deep"}
           variant="outline"
           onClick={() => router.push("/")}
         >
