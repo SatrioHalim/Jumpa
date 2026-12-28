@@ -1,9 +1,10 @@
 import AuthLayout from "@/components/layouts/AuthLayout";
+import RegisterSuccess from "@/components/views/RegisterSuccess";
 
 const RegisterSuccessPage = () => {
   return (
     <AuthLayout title="Jumpa | Register Success">
-      <h1>Registration Successful</h1>
+      <RegisterSuccess></RegisterSuccess>
     </AuthLayout>
   );
 };
