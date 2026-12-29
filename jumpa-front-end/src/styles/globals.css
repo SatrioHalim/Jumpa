@@ -54,8 +54,10 @@
   --text-price--font-weight: 700;
 
   /* ---------- Shadow → shadow-card, shadow-raised ---------- */
-  --shadow-card: 0 1px 2px 0 rgb(23 43 58 / 0.04), 0 2px 8px 0 rgb(23 43 58 / 0.06);
-  --shadow-raised: 0 4px 12px 0 rgb(23 43 58 / 0.08), 0 12px 32px 0 rgb(23 43 58 / 0.12);
+  --shadow-card:
+    0 1px 2px 0 rgb(23 43 58 / 0.04), 0 2px 8px 0 rgb(23 43 58 / 0.06);
+  --shadow-raised:
+    0 4px 12px 0 rgb(23 43 58 / 0.08), 0 12px 32px 0 rgb(23 43 58 / 0.12);
 }
 
 /*
@@ -101,8 +103,10 @@
   --warning-foreground: #172b3a;
 
   /* Shadow: kartu = shadow-card, modal/dropdown = shadow-raised */
-  --surface-shadow: 0 1px 2px 0 rgb(23 43 58 / 0.04), 0 2px 8px 0 rgb(23 43 58 / 0.06);
-  --overlay-shadow: 0 4px 12px 0 rgb(23 43 58 / 0.08), 0 12px 32px 0 rgb(23 43 58 / 0.12);
+  --surface-shadow:
+    0 1px 2px 0 rgb(23 43 58 / 0.04), 0 2px 8px 0 rgb(23 43 58 / 0.06);
+  --overlay-shadow:
+    0 4px 12px 0 rgb(23 43 58 / 0.08), 0 12px 32px 0 rgb(23 43 58 / 0.12);
 
   /*
    * Radius. HeroUI menurunkan skala dari --radius:
@@ -171,6 +175,12 @@
   .button {
     border-radius: var(--radius-md);
     font-weight: 600;
+  }
+  .button--outline {
+    border-color: var(--color-mint-deep);
+    --button-fg: var(--color-mint-deep);
+    --button-bg-hover: var(--color-mint-soft);
+    --button-bg-pressed: var(--color-mint-soft);
   }
   /* Kartu & modal radius-lg (16px). */
   .card {
