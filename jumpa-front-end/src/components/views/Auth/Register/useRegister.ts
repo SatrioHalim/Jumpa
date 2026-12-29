@@ -1,4 +1,4 @@
-import authServices from "@/services/auth";
+import authServices from "@/services/auth.service";
 import { IRegister } from "@/types/Auth";
 import { yupResolver } from "@hookform/resolvers/yup";
 import { useMutation } from "@tanstack/react-query";
@@ -8,7 +8,7 @@ import { useForm } from "react-hook-form";
 import * as yup from "yup";
 
 const registerSchema = yup.object().shape({
-  fullName: yup.string().required("Full name is required"),
+  fullname: yup.string().required("Full name is required"),
   username: yup.string().required("Username is required"),
   email: yup.string().email("Invalid email").required("Email is required"),
   password: yup
@@ -44,7 +44,7 @@ const useRegister = () => {
   } = useForm({
     resolver: yupResolver(registerSchema),
     defaultValues: {
-      fullName: "",
+      fullname: "",
       username: "",
       email: "",
       password: "",

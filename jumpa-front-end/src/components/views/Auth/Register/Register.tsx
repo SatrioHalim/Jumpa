@@ -57,7 +57,7 @@ const Register = () => {
             onSubmit={handleSubmit(handleRegister)}
           >
             <Controller
-              name="fullName"
+              name="fullname"
               control={control}
               render={({ field }) => (
                 <FloatingInput
@@ -67,7 +67,7 @@ const Register = () => {
                   type="text"
                   variant="primary"
                   autoComplete="off"
-                  errorMessage={errors.fullName?.message}
+                  errorMessage={errors.fullname?.message}
                 />
               )}
             ></Controller>
