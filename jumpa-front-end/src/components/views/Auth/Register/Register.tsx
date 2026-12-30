@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import useRegister from "./useRegister";
 import { Controller } from "react-hook-form";
-import { cn } from "@/utils/cn";
 
 const Register = () => {
   const {
@@ -38,7 +37,7 @@ const Register = () => {
       <Card className="w-full max-w-md">
         <CardContent className="p-2 sm:p-6">
           <h2 className="text-heading-2 text-foreground">Create Account</h2>
-          <p className="text-small text-muted mb-4">
+          <p className="text-small mt-2 text-muted mb-4">
             Have an account?&nbsp;
             <Link
               href={"/auth/login"}
